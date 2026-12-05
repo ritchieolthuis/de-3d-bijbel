@@ -3,3 +3,4 @@ Allow: /
 
 # Sitemaps
 Sitemap: https://de3dbijbel.nl/sitemap.xml
+Sitemap: https://de3dbijbel.nl/sitemap-paginas.xml
